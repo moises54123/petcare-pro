@@ -1,0 +1,14 @@
+# Copias y paquetes con datos del hosting (contienen la contraseña de la base de datos)
+despliegue-infinityfree/
+petcare-infinityfree.zip
+
+# Paquetes y copias generadas
+*.zip
+petcare/
+
+# Documentos académicos y de presentación (se entregan aparte)
+*.pdf
+TecnoFingNova 2026/
+
+# Configuración local del editor / asistente
+.claude/
